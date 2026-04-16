@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Landing Page CRO</title>
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "wc6o38ejmf");
+</script>
+<!-- Clarity code dán ở đây -->
+</head>
+
+<body>
+<h1>Đăng ký dịch vụ livestream</h1>
+<button>Đăng ký ngay</button>
+
+<p>Cuộn xuống để xem thêm...</p>
+<div style="height:1000px;"></div>
+
+<form>
+<input placeholder="Nhập email">
+<button>Gửi</button>
+</form>
+
+</body>
+</html>
